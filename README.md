@@ -15,37 +15,41 @@ This sample demonstrates how to customize column widths in a PDF document export
 
 ## Prerequisites
 
-- Visual Studio 2022 or Visual Studio Code
-- .NET SDK compatible with the project's target framework
+- [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+- [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
 ## How to Run the Project
 
-**Visual Studio 2022**
+**Visual Studio 2026**
 
-1. Clone or download the repository.
-2. Open the solution file `Customize-PDFExportedColumn.sln`.
-3. Restore all NuGet packages.
-4. Set the `Customize_PDFExportedColumn` project as the startup project if required.
-5. Build the solution.
-6. Run the application using `Ctrl+F5`.
+1. Clone or download this repository.
+2. Open the project file `Customize_PDFExportedColumn.csproj`.
+3. Restore the NuGet packages.
+4. Run the project.
 
 **Visual Studio Code**
 
-1. Open the repository folder in Visual Studio Code.
-2. Open the integrated terminal.
-3. Navigate to the project directory.
+1. Clone or download this repository.
+2. Open the repository folder in Visual Studio Code.
+3. Open the integrated terminal and make sure you are in the repository root, where `Customize_PDFExportedColumn.csproj` is located.
+4. Restore the project dependencies
 
-```bash
-cd Customize_PDFExportedColumn
+```shell
 dotnet restore
+```
+
+5. Run the application:
+
+```shell
 dotnet run
 ```
 
-4. Open the local URL displayed in the terminal after the application starts.
+6. Open the URL displayed in the terminal after the application starts.
 
-## Project Structure
+## References
 
-- `Customize_PDFExportedColumn/Pages/` — hosts the page that renders the Syncfusion DataGrid and executes the PDF export operation.
+- **Documentation**: [Getting started with Blazor DataGrid in Server App](https://help.syncfusion.com/grid-sdk/blazor/data-grid/getting-started-with-server-app)
+- **PDF export documentation**: [Blazor DataGrid PDF Export](https://help.syncfusion.com/grid-sdk/blazor/data-grid/pdf-export)
 
 ## Support and Feedback
 

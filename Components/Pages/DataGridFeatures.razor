@@ -44,6 +44,6 @@
                 new GridColumn(){ Field="CustomerID", HeaderText="Customer Name", TextAlign=TextAlign.Left, Width="100"},
                 new GridColumn(){ Field="OrderDate", HeaderText=" Order Date", Type=ColumnType.Date, Format="d", TextAlign=TextAlign.Left, Width="80"}
         };
-        await this.DefaultGrid.PdfExport(ExportProperties);
+        await this.DefaultGrid.ExportToPdfAsync(ExportProperties);
     }
 }
