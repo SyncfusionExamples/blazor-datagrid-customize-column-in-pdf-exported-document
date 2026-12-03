@@ -32,23 +32,19 @@ This sample demonstrates how to customize column widths in a PDF document export
 1. Clone or download this repository.
 2. Open the repository folder in Visual Studio Code.
 3. Open the integrated terminal and make sure you are in the repository root, where `Customize_PDFExportedColumn.csproj` is located.
-4. Restore the project dependencies and run the application:
+4. Restore the project dependencies
 
 ```shell
 dotnet restore
+```
+
+5. Run the application:
+
+```shell
 dotnet run
 ```
 
-5. Open the URL displayed in the terminal after the application starts.
-
-## Project Structure
-
-- `Components/Pages/DataGridFeatures.razor` — renders the Syncfusion DataGrid and executes the PDF export with custom column widths.
-- `Components/Layout/` — contains the main layout and navigation menu.
-- `Program.cs` — registers Syncfusion Blazor services and configures the Blazor Server pipeline.
-- `wwwroot/` — static assets such as styles and images.
-
-The sample uses the Syncfusion Blazor `Fluent 2` theme.
+6. Open the URL displayed in the terminal after the application starts.
 
 ## References
 
